@@ -1,4 +1,5 @@
-FROM alpine:latest
+# Pull the official Alpine image without requiring Docker Hub access.
+FROM public.ecr.aws/docker/library/alpine:latest
 
 RUN apk add --no-cache git git-lfs openssh-client
 
